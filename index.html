@@ -1,0 +1,97 @@
+<!doctype html><html><head><meta charset=utf8><meta name=viewport content="width=device-width,initial-scale=1,viewport-fit=cover"><style>:root{color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}html{scroll-padding-top:env(safe-area-inset-top,0px)}body{margin:0;padding:0;font:14px -apple-system,BlinkMacSystemFont,sans-serif;background:#fff;color:#000}img{max-width:100%}[hidden]:not([hidden=until-found i]){display:none!important}</style></head><body>
+<title>VPAZ Leerpad</title>
+<script src="js/mobiel.js"></script>
+<link rel="stylesheet" href="css/mobiel.css">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600&display=swap">
+
+<link rel="stylesheet" href="css/stijl.css">
+<div class="top">
+  <div class="top-in">
+    <button class="terug" data-nav="overzicht"><span class="terug-pijl" aria-hidden="true">&#8249;</span><span class="terug-tekst">E-Learning</span></button>
+    <span class="caps" id="modlabel">Overzicht</span>
+    <button class="lade-knop" id="ladeknop" data-lade="1" aria-label="Inhoud openen" aria-expanded="false" hidden></button>
+    <span class="voort" id="voort" hidden>
+      <span class="voort-track"><i id="voortbalk"></i></span>
+      <b id="voorttekst"></b>
+    </span>
+    <span class="punten"><b id="score">0</b> punten</span>
+  </div>
+  <div class="zoekbalk" id="zoekbalk" hidden>
+    <div class="zoekuit" id="zoekuit"></div>
+  </div>
+</div>
+
+<div class="lade-achter" id="ladeachter" data-lade="1" hidden></div>
+<nav class="tabbalk" id="tabbalk" aria-label="Snel naar"></nav>
+<nav class="rail" id="rail" aria-label="Snel naar"></nav>
+<div class="shell">
+  <aside class="zij" id="zij"></aside>
+  <div id="midden"></div>
+  <div id="rechts"></div>
+</div>
+
+<div id="doelvenster" class="modaal doelmodaal" hidden>
+  <div class="modaal-vlak" role="dialog" aria-modal="true" aria-labelledby="leerdoelkop">
+    <div class="modaal-in" id="doelvensterin"></div>
+  </div>
+</div>
+
+<div id="uitslag" class="modaal" hidden>
+  <div class="modaal-vlak" role="dialog" aria-modal="true" aria-labelledby="uitslagkop">
+    <button class="modaal-dicht" data-uitdicht="1" aria-label="Venster sluiten">&times;</button>
+    <div class="modaal-in" id="uitslagin"></div>
+  </div>
+</div>
+
+<div id="bevestig" class="modaal" hidden>
+  <div class="modaal-vlak smal" role="dialog" aria-modal="true" aria-labelledby="bevestigkop">
+    <div class="modaal-in" id="bevestigin"></div>
+  </div>
+</div>
+
+<div id="feest" class="modaal" hidden>
+  <div class="modaal-vlak smal" role="dialog" aria-modal="true" aria-labelledby="feestkop">
+    <button class="modaal-dicht" data-feestdicht="1" aria-label="Venster sluiten">&times;</button>
+    <div class="modaal-in" id="feestin"></div>
+  </div>
+</div>
+
+<div id="casuitslag" class="modaal" hidden>
+  <div class="modaal-vlak" role="dialog" aria-modal="true" aria-labelledby="casuitslagkop">
+    <button class="modaal-dicht" data-casdicht="1" aria-label="Venster sluiten">&times;</button>
+    <div class="modaal-in" id="casuitslagin"></div>
+  </div>
+</div>
+
+<div id="leerdoelvenster" class="modaal" hidden>
+  <div class="modaal-vlak leerdoel-vlak" role="dialog" aria-modal="true" aria-labelledby="leerdoelkop">
+    <div class="modaal-in" id="leerdoelin"></div>
+  </div>
+</div>
+
+<div id="tip" class="tip" hidden></div>
+
+<script src="js/data/inhoud.js"></script>
+<script src="js/lessen/les10.js"></script>
+<script src="js/lessen/les1.js"></script>
+<script src="js/lessen/les0.js"></script>
+<script src="js/lessen/les2.js"></script>
+<script src="js/lessen/les3.js"></script>
+<script src="js/lessen/les4.js"></script>
+<script src="js/lessen/les5.js"></script>
+<script src="js/lessen/les7.js"></script>
+<script src="js/lessen/les8.js"></script>
+<script src="js/lessen/les9.js"></script>
+<script src="js/modules/afk.js"></script>
+<script src="js/modules/klas.js"></script>
+<script src="js/modules/toets.js"></script>
+<script src="js/modules/bgx.js"></script>
+<script src="js/modules/ziekte.js"></script>
+<script src="js/modules/begrip.js"></script>
+
+<script src="js/data/lessen.js"></script>
+<script src="js/app.js"></script>
+
+<script src="js/zoom.js"></script></body></html>

@@ -1,0 +1,1 @@
+function zzGroot(i){var d=document.createElement("div");d.className="zz-zoom";var m=new Image();m.src=i.src;m.alt=i.alt;d.appendChild(m);d.onclick=function(){d.remove()};document.body.appendChild(d)}
